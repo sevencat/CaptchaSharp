@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <AssemblyName>CaptchaSharp</AssemblyName>
+    <RootNamespace>CaptchaSharp</RootNamespace>
+    <PackageId>Sevencat.Captcha</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>CaptchaSharp contributors</Authors>
+    <RepositoryUrl>https://github.com/sevencat/CaptchaSharp</RepositoryUrl>
+    <PackageDescription>与后端无关的验证码生成库：基于 Sevencat.ImageFacade，支持 PNG/JPEG 静态图与运动型动画 GIF，附带单次有效、可过期、限次数的服务端挑战协议。</PackageDescription>
+    <PackageTags>captcha;image;imagefacade;gif;security</PackageTags>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Sevencat.ImageFacade" Version="0.8.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

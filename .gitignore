@@ -424,3 +424,16 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Reference implementation kept only for comparison, not part of this build
+/SixLaborsCaptcha-master
+
+# BeadSharp task state (local SQLite database)
+.bdsharp/bdsharp.db
+.bdsharp/*.db-shm
+.bdsharp/*.db-wal
+
+# Sample program output (generated captcha images)
+/samples/CaptchaSharp.Sample/output/
+bin
+obj
